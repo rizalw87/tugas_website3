@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80" width="280" height="80">
+  <defs>
+    <linearGradient id="mountainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a6b3c"/>
+      <stop offset="100%" style="stop-color:#2d9b57"/>
+    </linearGradient>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8813a"/>
+      <stop offset="100%" style="stop-color:#f4a261"/>
+    </linearGradient>
+  </defs>
+  <!-- Sun -->
+  <circle cx="45" cy="22" r="10" fill="url(#sunGrad)" opacity="0.9"/>
+  <!-- Sun rays -->
+  <g stroke="#f4a261" stroke-width="1.5" opacity="0.5">
+    <line x1="45" y1="8" x2="45" y2="4"/>
+    <line x1="55" y1="12" x2="58" y2="9"/>
+    <line x1="59" y1="22" x2="63" y2="22"/>
+    <line x1="55" y1="32" x2="58" y2="35"/>
+    <line x1="35" y1="12" x2="32" y2="9"/>
+    <line x1="31" y1="22" x2="27" y2="22"/>
+    <line x1="35" y1="32" x2="32" y2="35"/>
+  </g>
+  <!-- Back mountain -->
+  <polygon points="15,60 45,20 75,60" fill="#2d9b57" opacity="0.5"/>
+  <!-- Front mountain -->
+  <polygon points="25,60 50,25 75,60" fill="url(#mountainGrad)"/>
+  <!-- Snow cap -->
+  <polygon points="50,25 44,35 50,32 56,35" fill="white" opacity="0.8"/>
+  <!-- Small mountain -->
+  <polygon points="55,60 70,38 85,60" fill="#1a6b3c" opacity="0.7"/>
+  <!-- Trees -->
+  <polygon points="18,60 22,48 26,60" fill="#0f4d2a" opacity="0.6"/>
+  <polygon points="78,60 82,45 86,60" fill="#0f4d2a" opacity="0.6"/>
+  <!-- Ground line -->
+  <rect x="10" y="59" width="80" height="3" rx="1.5" fill="url(#mountainGrad)" opacity="0.3"/>
+  <!-- Text: EXPLORE -->
+  <text x="100" y="38" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="26" fill="#1a1a2e" letter-spacing="1">EXPLORE</text>
+  <!-- Text: OUTBOUND -->
+  <text x="100" y="58" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="16" fill="#1a6b3c" letter-spacing="3">OUTBOUND</text>
+  <!-- Accent line -->
+  <rect x="100" y="42" width="45" height="2.5" rx="1.25" fill="url(#sunGrad)"/>
+</svg>
